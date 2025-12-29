@@ -1097,6 +1097,14 @@
         "id":"00102160"
     },
     {
+        "name":">Ethnic Group Code Sequence",
+        "tag":"(0010,2161)",
+        "stdCompIOD":"Y",
+        "basicProfile":"X",
+        "rtnPatCharsOpt":"K",
+        "id":"00102161"
+    },
+    {
         "name":"Exclusion Start DateTime",
         "tag":"(0018,9804)",
         "stdCompIOD":"Y",
@@ -4537,6 +4545,14 @@
         "basicProfile":"U",
         "rtnUIDsOpt":"K",
         "id":"00200200"
+    },
+    {
+        "name":"Table Top Position Alignment UID",
+        "tag":"(300A,0054)",
+        "stdCompIOD":"Y",
+        "basicProfile":"U",
+        "rtnUIDsOpt":"K",
+        "id":"300a0054"
     },
     {
         "name":"Target UID",

@@ -360,6 +360,16 @@
         "ciod":"Tractography Results"
     },
     {
+        "name":"Label Map Segmentation Storage",
+        "id":"1.2.840.10008.5.1.4.1.1.66.7",
+        "ciod":"Segmentation"
+    },
+    {
+        "name":"Height Map Segmentation Storage",
+        "id":"1.2.840.10008.5.1.4.1.1.66.8",
+        "ciod":"Height Map Segmentation"
+    },
+    {
         "name":"Real World Value Mapping Storage",
         "id":"1.2.840.10008.5.1.4.1.1.67",
         "ciod":"Real World Value Mapping"
@@ -623,6 +633,11 @@
         "name":"Enhanced X-Ray Radiation Dose SR Storage",
         "id":"1.2.840.10008.5.1.4.1.1.88.76",
         "ciod":"Enhanced X-Ray Radiation Dose SR"
+    },
+    {
+        "name":"Waveform Annotation SR Storage",
+        "id":"1.2.840.10008.5.1.4.1.1.88.77",
+        "ciod":"Waveform Annotation SR"
     },
     {
         "name":"Content Assessment Results Storage",

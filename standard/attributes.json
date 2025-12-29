@@ -1647,6 +1647,24 @@
         "id":"0008114b"
     },
     {
+        "tag":"(0008,114C)",
+        "name":"Referenced Segmentation Sequence",
+        "keyword":"ReferencedSegmentationSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0008114c"
+    },
+    {
+        "tag":"(0008,114D)",
+        "name":"Referenced Surface Segmentation Sequence",
+        "keyword":"ReferencedSurfaceSegmentationSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0008114d"
+    },
+    {
         "tag":"(0008,1150)",
         "name":"Referenced SOP Class UID",
         "keyword":"ReferencedSOPClassUID",
@@ -2887,6 +2905,15 @@
         "valueMultiplicity":"1",
         "retired":"N",
         "id":"00102160"
+    },
+    {
+        "tag":"(0010,2161)",
+        "name":"Ethnic Group Code Sequence",
+        "keyword":"EthnicGroupCodeSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00102161"
     },
     {
         "tag":"(0010,2180)",
@@ -5173,6 +5200,834 @@
         "valueMultiplicity":"1",
         "retired":"N",
         "id":"0014511f"
+    },
+    {
+        "tag":"(0014,6001)",
+        "name":"Thermal Camera Settings Sequence",
+        "keyword":"ThermalCameraSettingsSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146001"
+    },
+    {
+        "tag":"(0014,6002)",
+        "name":"Acquisition Frame Rate",
+        "keyword":"AcquisitionFrameRate",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146002"
+    },
+    {
+        "tag":"(0014,6003)",
+        "name":"Integration Time",
+        "keyword":"IntegrationTime",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146003"
+    },
+    {
+        "tag":"(0014,6004)",
+        "name":"Number of Calibration Frames",
+        "keyword":"NumberOfCalibrationFrames",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146004"
+    },
+    {
+        "tag":"(0014,6005)",
+        "name":"Number of Rows in Full Acquisition Image",
+        "keyword":"NumberOfRowsInFullAcquisitionImage",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146005"
+    },
+    {
+        "tag":"(0014,6006)",
+        "name":"Number Of Columns in Full Acquisition Image",
+        "keyword":"NumberOfColumnsInFullAcquisitionImage",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146006"
+    },
+    {
+        "tag":"(0014,6007)",
+        "name":"Thermal Source Settings Sequence",
+        "keyword":"ThermalSourceSettingsSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146007"
+    },
+    {
+        "tag":"(0014,6008)",
+        "name":"Source Horizontal Pitch",
+        "keyword":"SourceHorizontalPitch",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146008"
+    },
+    {
+        "tag":"(0014,6009)",
+        "name":"Source Vertical Pitch",
+        "keyword":"SourceVerticalPitch",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146009"
+    },
+    {
+        "tag":"(0014,600A)",
+        "name":"Source Horizontal Scan Speed",
+        "keyword":"SourceHorizontalScanSpeed",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014600a"
+    },
+    {
+        "tag":"(0014,600B)",
+        "name":"Thermal Source Modulation Frequency",
+        "keyword":"ThermalSourceModulationFrequency",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014600b"
+    },
+    {
+        "tag":"(0014,600C)",
+        "name":"Induction Source Setting Sequence",
+        "keyword":"InductionSourceSettingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014600c"
+    },
+    {
+        "tag":"(0014,600D)",
+        "name":"Coil Frequency",
+        "keyword":"CoilFrequency",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014600d"
+    },
+    {
+        "tag":"(0014,600E)",
+        "name":"Current Amplitude Across Coil",
+        "keyword":"CurrentAmplitudeAcrossCoil",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014600e"
+    },
+    {
+        "tag":"(0014,600F)",
+        "name":"Flash Source Setting Sequence",
+        "keyword":"FlashSourceSettingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014600f"
+    },
+    {
+        "tag":"(0014,6010)",
+        "name":"Flash Duration",
+        "keyword":"FlashDuration",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146010"
+    },
+    {
+        "tag":"(0014,6011)",
+        "name":"Flash Frame Number",
+        "keyword":"FlashFrameNumber",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"00146011"
+    },
+    {
+        "tag":"(0014,6012)",
+        "name":"Laser Source Setting Sequence",
+        "keyword":"LaserSourceSettingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146012"
+    },
+    {
+        "tag":"(0014,6013)",
+        "name":"Horizontal Laser Spot Dimension",
+        "keyword":"HorizontalLaserSpotDimension",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146013"
+    },
+    {
+        "tag":"(0014,6014)",
+        "name":"Vertical Laser Spot Dimension",
+        "keyword":"VerticalLaserSpotDimension",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146014"
+    },
+    {
+        "tag":"(0014,6015)",
+        "name":"Laser Wavelength",
+        "keyword":"LaserWavelength",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146015"
+    },
+    {
+        "tag":"(0014,6016)",
+        "name":"Laser Power",
+        "keyword":"LaserPower",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146016"
+    },
+    {
+        "tag":"(0014,6017)",
+        "name":"Forced Gas Setting Sequence",
+        "keyword":"ForcedGasSettingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146017"
+    },
+    {
+        "tag":"(0014,6018)",
+        "name":"Vibration Source Setting Sequence",
+        "keyword":"VibrationSourceSettingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146018"
+    },
+    {
+        "tag":"(0014,6019)",
+        "name":"Vibration Excitation Frequency",
+        "keyword":"VibrationExcitationFrequency",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146019"
+    },
+    {
+        "tag":"(0014,601A)",
+        "name":"Vibration Excitation Voltage",
+        "keyword":"VibrationExcitationVoltage",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014601a"
+    },
+    {
+        "tag":"(0014,601B)",
+        "name":"Thermography Data Capture Method",
+        "keyword":"ThermographyDataCaptureMethod",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014601b"
+    },
+    {
+        "tag":"(0014,601C)",
+        "name":"Thermal Technique",
+        "keyword":"ThermalTechnique",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014601c"
+    },
+    {
+        "tag":"(0014,601D)",
+        "name":"Thermal Camera Core Sequence",
+        "keyword":"ThermalCameraCoreSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014601d"
+    },
+    {
+        "tag":"(0014,601E)",
+        "name":"Detector Wavelength Range",
+        "keyword":"DetectorWavelengthRange",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014601e"
+    },
+    {
+        "tag":"(0014,601F)",
+        "name":"Thermal Camera Calibration Type",
+        "keyword":"ThermalCameraCalibrationType",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014601f"
+    },
+    {
+        "tag":"(0014,6020)",
+        "name":"Acquisition Image Counter",
+        "keyword":"AcquisitionImageCounter",
+        "valueRepresentation":"UV",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146020"
+    },
+    {
+        "tag":"(0014,6021)",
+        "name":"Front Panel Temperature",
+        "keyword":"FrontPanelTemperature",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146021"
+    },
+    {
+        "tag":"(0014,6022)",
+        "name":"Air Gap Temperature",
+        "keyword":"AirGapTemperature",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146022"
+    },
+    {
+        "tag":"(0014,6023)",
+        "name":"Vertical Pixel Size",
+        "keyword":"VerticalPixelSize",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146023"
+    },
+    {
+        "tag":"(0014,6024)",
+        "name":"Horizontal Pixel Size",
+        "keyword":"HorizontalPixelSize",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146024"
+    },
+    {
+        "tag":"(0014,6025)",
+        "name":"Data Streaming Protocol",
+        "keyword":"DataStreamingProtocol",
+        "valueRepresentation":"ST",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"00146025"
+    },
+    {
+        "tag":"(0014,6026)",
+        "name":"Lens Sequence",
+        "keyword":"LensSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146026"
+    },
+    {
+        "tag":"(0014,6027)",
+        "name":"Field of View",
+        "keyword":"FieldOfView",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146027"
+    },
+    {
+        "tag":"(0014,6028)",
+        "name":"Lens Filter Manufacturer",
+        "keyword":"LensFilterManufacturer",
+        "valueRepresentation":"LO",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146028"
+    },
+    {
+        "tag":"(0014,6029)",
+        "name":"Cutoff Filter Type",
+        "keyword":"CutoffFilterType",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146029"
+    },
+    {
+        "tag":"(0014,602A)",
+        "name":"Lens Filter Cut-Off Wavelength",
+        "keyword":"LensFilterCutOffWavelength",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"0014602a"
+    },
+    {
+        "tag":"(0014,602B)",
+        "name":"Thermal Source Sequence",
+        "keyword":"ThermalSourceSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014602b"
+    },
+    {
+        "tag":"(0014,602C)",
+        "name":"Thermal Source Motion State",
+        "keyword":"ThermalSourceMotionState",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014602c"
+    },
+    {
+        "tag":"(0014,602D)",
+        "name":"Thermal Source Motion Type",
+        "keyword":"ThermalSourceMotionType",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014602d"
+    },
+    {
+        "tag":"(0014,602E)",
+        "name":"Induction Heating Sequence",
+        "keyword":"InductionHeatingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014602e"
+    },
+    {
+        "tag":"(0014,602F)",
+        "name":"Coil Configuration ID",
+        "keyword":"CoilConfigurationID",
+        "valueRepresentation":"ST",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014602f"
+    },
+    {
+        "tag":"(0014,6030)",
+        "name":"Number of Turns in Coil",
+        "keyword":"NumberOfTurnsInCoil",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146030"
+    },
+    {
+        "tag":"(0014,6031)",
+        "name":"Shape of Individual Turn",
+        "keyword":"ShapeOfIndividualTurn",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146031"
+    },
+    {
+        "tag":"(0014,6032)",
+        "name":"Size of Individual Turn",
+        "keyword":"SizeOfIndividualTurn",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"00146032"
+    },
+    {
+        "tag":"(0014,6033)",
+        "name":"Distance Between Turns",
+        "keyword":"DistanceBetweenTurns",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"00146033"
+    },
+    {
+        "tag":"(0014,6034)",
+        "name":"Flash Heating Sequence",
+        "keyword":"FlashHeatingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146034"
+    },
+    {
+        "tag":"(0014,6035)",
+        "name":"Number of Lamps",
+        "keyword":"NumberOfLamps",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146035"
+    },
+    {
+        "tag":"(0014,6036)",
+        "name":"Flash Synchronization Protocol",
+        "keyword":"FlashSynchronizationProtocol",
+        "valueRepresentation":"ST",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146036"
+    },
+    {
+        "tag":"(0014,6037)",
+        "name":"Flash Modification Status",
+        "keyword":"FlashModificationStatus",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146037"
+    },
+    {
+        "tag":"(0014,6038)",
+        "name":"Laser Heating Sequence",
+        "keyword":"LaserHeatingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146038"
+    },
+    {
+        "tag":"(0014,6039)",
+        "name":"Laser Manufacturer",
+        "keyword":"LaserManufacturer",
+        "valueRepresentation":"LO",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146039"
+    },
+    {
+        "tag":"(0014,603A)",
+        "name":"Laser Model Number",
+        "keyword":"LaserModelNumber",
+        "valueRepresentation":"LO",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014603a"
+    },
+    {
+        "tag":"(0014,603B)",
+        "name":"Laser Type Description",
+        "keyword":"LaserTypeDescription",
+        "valueRepresentation":"ST",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014603b"
+    },
+    {
+        "tag":"(0014,603C)",
+        "name":"Forced Gas Heating Sequence",
+        "keyword":"ForcedGasHeatingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014603c"
+    },
+    {
+        "tag":"(0014,603D)",
+        "name":"Gas Used for Heating/Cooling Part",
+        "keyword":"GasUsedForHeatingCoolingPart",
+        "valueRepresentation":"LO",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014603d"
+    },
+    {
+        "tag":"(0014,603E)",
+        "name":"Vibration/Sonic Heating Sequence",
+        "keyword":"VibrationSonicHeatingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014603e"
+    },
+    {
+        "tag":"(0014,603F)",
+        "name":"Probe Manufacturer",
+        "keyword":"ProbeManufacturer",
+        "valueRepresentation":"LO",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014603f"
+    },
+    {
+        "tag":"(0014,6040)",
+        "name":"Probe Model Number",
+        "keyword":"ProbeModelNumber",
+        "valueRepresentation":"LO",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146040"
+    },
+    {
+        "tag":"(0014,6041)",
+        "name":"Aperture Size",
+        "keyword":"ApertureSize",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146041"
+    },
+    {
+        "tag":"(0014,6042)",
+        "name":"Probe Resonant Frequency",
+        "keyword":"ProbeResonantFrequency",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146042"
+    },
+    {
+        "tag":"(0014,6043)",
+        "name":"Heat Source Description",
+        "keyword":"HeatSourceDescription",
+        "valueRepresentation":"UT",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146043"
+    },
+    {
+        "tag":"(0014,6044)",
+        "name":"Surface Preparation with Optical Coating",
+        "keyword":"SurfacePreparationWithOpticalCoating",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146044"
+    },
+    {
+        "tag":"(0014,6045)",
+        "name":"Optical Coating Type",
+        "keyword":"OpticalCoatingType",
+        "valueRepresentation":"ST",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146045"
+    },
+    {
+        "tag":"(0014,6046)",
+        "name":"Thermal Conductivity of Exposed Surface",
+        "keyword":"ThermalConductivityOfExposedSurface",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146046"
+    },
+    {
+        "tag":"(0014,6047)",
+        "name":"Material Density",
+        "keyword":"MaterialDensity",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146047"
+    },
+    {
+        "tag":"(0014,6048)",
+        "name":"Specific Heat of Inspection Surface",
+        "keyword":"SpecificHeatOfInspectionSurface",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146048"
+    },
+    {
+        "tag":"(0014,6049)",
+        "name":"Emissivity of Inspection Surface",
+        "keyword":"EmissivityOfInspectionSurface",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146049"
+    },
+    {
+        "tag":"(0014,604A)",
+        "name":"Electromagnetic Classification of Inspection Surface",
+        "keyword":"ElectromagneticClassificationOfInspectionSurface",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"0014604a"
+    },
+    {
+        "tag":"(0014,604C)",
+        "name":"Moving Window Size",
+        "keyword":"MovingWindowSize",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014604c"
+    },
+    {
+        "tag":"(0014,604D)",
+        "name":"Moving Window Type",
+        "keyword":"MovingWindowType",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014604d"
+    },
+    {
+        "tag":"(0014,604E)",
+        "name":"Moving Window Weights",
+        "keyword":"MovingWindowWeights",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"0014604e"
+    },
+    {
+        "tag":"(0014,604F)",
+        "name":"Moving Window Pitch",
+        "keyword":"MovingWindowPitch",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014604f"
+    },
+    {
+        "tag":"(0014,6050)",
+        "name":"Moving Window Padding Scheme",
+        "keyword":"MovingWindowPaddingScheme",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146050"
+    },
+    {
+        "tag":"(0014,6051)",
+        "name":"Moving Window Padding Sength",
+        "keyword":"MovingWindowPaddingLength",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146051"
+    },
+    {
+        "tag":"(0014,6052)",
+        "name":"Spatial Filtering Parameters Sequence",
+        "keyword":"SpatialFilteringParametersSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146052"
+    },
+    {
+        "tag":"(0014,6053)",
+        "name":"Spatial Filtering Scheme",
+        "keyword":"SpatialFilteringScheme",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146053"
+    },
+    {
+        "tag":"(0014,6056)",
+        "name":"Horizontal Moving Window Size",
+        "keyword":"HorizontalMovingWindowSize",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146056"
+    },
+    {
+        "tag":"(0014,6057)",
+        "name":"Vertical Moving Window Size",
+        "keyword":"VerticalMovingWindowSize",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146057"
+    },
+    {
+        "tag":"(0014,6059)",
+        "name":"Polynomial Fitting Sequence",
+        "keyword":"PolynomialFittingSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146059"
+    },
+    {
+        "tag":"(0014,605A)",
+        "name":"Fitting Data Type",
+        "keyword":"FittingDataType",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"0014605a"
+    },
+    {
+        "tag":"(0014,605B)",
+        "name":"Operation on Time Axis Before Fitting",
+        "keyword":"OperationOnTimeAxisBeforeFitting",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014605b"
+    },
+    {
+        "tag":"(0014,605C)",
+        "name":"Operation on Pixel Intensity Before Fitting",
+        "keyword":"OperationOnPixelIntensityBeforeFitting",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014605c"
+    },
+    {
+        "tag":"(0014,605D)",
+        "name":"Order of Polynomial",
+        "keyword":"OrderOfPolynomial",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014605d"
+    },
+    {
+        "tag":"(0014,605E)",
+        "name":"Independent Variable for Polynomial Fit",
+        "keyword":"IndependentVariableForPolynomialFit",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"0014605e"
+    },
+    {
+        "tag":"(0014,605F)",
+        "name":"PolynomialCoefficients",
+        "keyword":"PolynomialCoefficients",
+        "valueRepresentation":"DS",
+        "valueMultiplicity":"1-n",
+        "retired":"N",
+        "id":"0014605f"
+    },
+    {
+        "tag":"(0014,6060)",
+        "name":"Thermography Pixel Data Unit",
+        "keyword":"ThermographyPixelDataUnit",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00146060"
     },
     {
         "tag":"(0016,0001)",
@@ -16803,6 +17658,15 @@
         "id":"00221622"
     },
     {
+        "tag":"(0022,1623)",
+        "name":"Ophthalmic Anatomic Reference Point Frame Coordinate",
+        "keyword":"OphthalmicAnatomicReferencePointFrameCoordinate",
+        "valueRepresentation":"FL",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00221623"
+    },
+    {
         "tag":"(0022,1624)",
         "name":"Ophthalmic Anatomic Reference Point X-Coordinate",
         "keyword":"OphthalmicAnatomicReferencePointXCoordinate",
@@ -16821,6 +17685,15 @@
         "id":"00221626"
     },
     {
+        "tag":"(0022,1627)",
+        "name":"Ophthalmic En Face Volume Descriptor Sequence",
+        "keyword":"OphthalmicEnFaceVolumeDescriptorSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00221627"
+    },
+    {
         "tag":"(0022,1628)",
         "name":"Ophthalmic En Face Image Quality Rating Sequence",
         "keyword":"OphthalmicEnFaceImageQualityRatingSequence",
@@ -16830,6 +17703,15 @@
         "id":"00221628"
     },
     {
+        "tag":"(0022,1629)",
+        "name":"Ophthalmic En Face Volume Descriptor Scope",
+        "keyword":"OphthalmicEnFaceVolumeDescriptorScope",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00221629"
+    },
+    {
         "tag":"(0022,1630)",
         "name":"Quality Threshold",
         "keyword":"QualityThreshold",
@@ -16837,6 +17719,33 @@
         "valueMultiplicity":"1",
         "retired":"N",
         "id":"00221630"
+    },
+    {
+        "tag":"(0022,1632)",
+        "name":"Ophthalmic Anatomic Reference Point Sequence",
+        "keyword":"OphthalmicAnatomicReferencePointSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00221632"
+    },
+    {
+        "tag":"(0022,1633)",
+        "name":"Ophthalmic Anatomic Reference Point Localization Type",
+        "keyword":"OphthalmicAnatomicReferencePointLocalizationType",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00221633"
+    },
+    {
+        "tag":"(0022,1634)",
+        "name":"Primary Anatomic Structure Item Index",
+        "keyword":"PrimaryAnatomicStructureItemIndex",
+        "valueRepresentation":"IS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00221634"
     },
     {
         "tag":"(0022,1640)",
@@ -21143,7 +22052,7 @@
     {
         "tag":"(003A,0320)",
         "name":"Summarized Filter Lookup Table Sequence",
-        "keyword":"SummarizedFilterLookupTable",
+        "keyword":"SummarizedFilterLookupTableSequence",
         "valueRepresentation":"SQ",
         "valueMultiplicity":"1",
         "retired":"N",
@@ -21188,7 +22097,7 @@
     {
         "tag":"(003A,0325)",
         "name":"Analog Filter Type Code Sequence",
-        "keyword":"AnalogFilterType",
+        "keyword":"AnalogFilterTypeCodeSequence",
         "valueRepresentation":"SQ",
         "valueMultiplicity":"1",
         "retired":"N",
@@ -27115,6 +28024,15 @@
         "valueMultiplicity":"1",
         "retired":"N",
         "id":"00660004"
+    },
+    {
+        "tag":"(0066,0005)",
+        "name":"Surface Offset",
+        "keyword":"SurfaceOffset",
+        "valueRepresentation":"FL",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"00660005"
     },
     {
         "tag":"(0066,0009)",
@@ -34866,6 +35784,15 @@
         "id":"30020135"
     },
     {
+        "tag":"(3002,0136)",
+        "name":"RT Cone-Beam Imaging Geometry Sequence",
+        "keyword":"RTConeBeamImagingGeometrySequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"30020136"
+    },
+    {
         "tag":"(3004,0001)",
         "name":"DVH Type",
         "keyword":"DVHType",
@@ -34961,7 +35888,7 @@
         "keyword":"DoseValue",
         "valueRepresentation":"DS",
         "valueMultiplicity":"1",
-        "retired":"Y",
+        "retired":"N",
         "id":"30040012"
     },
     {
@@ -34972,6 +35899,15 @@
         "valueMultiplicity":"1-3",
         "retired":"N",
         "id":"30040014"
+    },
+    {
+        "tag":"(3004,0016)",
+        "name":"Recommended Isodose Level Sequence",
+        "keyword":"RecommendedIsodoseLevelSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"30040016"
     },
     {
         "tag":"(3004,0040)",
@@ -36954,6 +37890,15 @@
         "id":"300a0053"
     },
     {
+        "tag":"(300A,0054)",
+        "name":"Table Top Position Alignment UID",
+        "keyword":"TableTopPositionAlignmentUID",
+        "valueRepresentation":"UI",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"300a0054"
+    },
+    {
         "tag":"(300A,0055)",
         "name":"RT Plan Relationship",
         "keyword":"RTPlanRelationship",
@@ -38142,6 +39087,15 @@
         "id":"300a0134"
     },
     {
+        "tag":"(300A,0135)",
+        "name":"",
+        "keyword":"",
+        "valueRepresentation":"",
+        "valueMultiplicity":"",
+        "retired":"Y",
+        "id":"300a0135"
+    },
+    {
         "tag":"(300A,0140)",
         "name":"Table Top Pitch Angle",
         "keyword":"TableTopPitchAngle",
@@ -39238,6 +40192,15 @@
         "valueMultiplicity":"1",
         "retired":"N",
         "id":"300a02eb"
+    },
+    {
+        "tag":"(300A,02EC)",
+        "name":"Compensator Surface Representation Flag",
+        "keyword":"CompensatorSurfaceRepresentationFlag",
+        "valueRepresentation":"CS",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"300a02ec"
     },
     {
         "tag":"(300A,0302)",
@@ -42046,6 +43009,33 @@
         "valueMultiplicity":"1",
         "retired":"N",
         "id":"300a079e"
+    },
+    {
+        "tag":"(300A,079F)",
+        "name":"Patient Treatment Preparation Sequence",
+        "keyword":"PatientTreatmentPreparationSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"300a079f"
+    },
+    {
+        "tag":"(300A,07A0)",
+        "name":"Patient to Equipment Relationship Sequence",
+        "keyword":"PatientToEquipmentRelationshipSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"300a07a0"
+    },
+    {
+        "tag":"(300A,07A1)",
+        "name":"Imaging Equipment to Treatment Delivery Device Relationship Sequence",
+        "keyword":"ImagingEquipmentToTreatmentDeliveryDeviceRelationshipSequence",
+        "valueRepresentation":"SQ",
+        "valueMultiplicity":"1",
+        "retired":"N",
+        "id":"300a07a1"
     },
     {
         "tag":"(300C,0002)",

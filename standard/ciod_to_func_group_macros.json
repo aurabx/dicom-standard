@@ -735,6 +735,13 @@
         "moduleType":"Multi-frame"
     },
     {
+        "ciodId":"enhanced-ct-image",
+        "macroId":"rt-cone-beam-imaging",
+        "usage":"U",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
         "ciodId":"enhanced-xa-image",
         "macroId":"frame-content",
         "usage":"M",
@@ -1144,7 +1151,7 @@
         "ciodId":"segmentation",
         "macroId":"segmentation",
         "usage":"C",
-        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is not TILED_FULL",
+        "conditionalStatement":"Required if Dimension Organization Type (0020,9311) is not TILED_FULL and Segmentation Type (0062,0001) is not LABELMAP.",
         "moduleType":"Multi-frame"
     },
     {
@@ -3040,6 +3047,62 @@
     {
         "ciodId":"confocal-microscopy-tiled-pyramidal-image",
         "macroId":"frame-anatomy",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"pixel-measures",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"frame-content",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"plane-position-patient",
+        "usage":"C",
+        "conditionalStatement":"Required if value of Rows is greater than 1, may be present otherwise",
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"plane-orientation-patient",
+        "usage":"C",
+        "conditionalStatement":"Required if value of Rows is greater than 1, may be present otherwise",
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"referenced-image",
+        "usage":"U",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"derivation-image",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"real-world-value-mapping",
+        "usage":"M",
+        "conditionalStatement":null,
+        "moduleType":"Multi-frame"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "macroId":"segmentation",
         "usage":"M",
         "conditionalStatement":null,
         "moduleType":"Multi-frame"

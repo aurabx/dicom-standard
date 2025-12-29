@@ -253,6 +253,13 @@
     },
     {
         "ciodId":"ct-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"ct-image",
         "moduleId":"image-plane",
         "usage":"M",
         "conditionalStatement":null,
@@ -408,6 +415,13 @@
     {
         "ciodId":"mr-image",
         "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"mr-image",
+        "moduleId":"enhanced-patient-orientation",
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
@@ -1212,6 +1226,13 @@
     },
     {
         "ciodId":"secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"secondary-capture-image",
         "moduleId":"image-plane",
         "usage":"U",
         "conditionalStatement":null,
@@ -1367,6 +1388,13 @@
     {
         "ciodId":"multi-frame-single-bit-secondary-capture-image",
         "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-single-bit-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
@@ -1549,6 +1577,13 @@
     {
         "ciodId":"multi-frame-grayscale-byte-secondary-capture-image",
         "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-grayscale-byte-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
@@ -1758,6 +1793,13 @@
     },
     {
         "ciodId":"multi-frame-grayscale-word-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-grayscale-word-secondary-capture-image",
         "moduleId":"image-pixel",
         "usage":"M",
         "conditionalStatement":null,
@@ -1955,6 +1997,13 @@
     {
         "ciodId":"multi-frame-true-color-secondary-capture-image",
         "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"multi-frame-true-color-secondary-capture-image",
+        "moduleId":"enhanced-patient-orientation",
         "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
@@ -2663,7 +2712,7 @@
         "ciodId":"rt-image",
         "moduleId":"cine",
         "usage":"C",
-        "conditionalStatement":"Required if multi-frame image is a cine image.",
+        "conditionalStatement":"Required if Multi-frame Image is a cine image.",
         "informationEntity":"Image"
     },
     {
@@ -11158,6 +11207,97 @@
         "informationEntity":"SR Document"
     },
     {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"patient",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"clinical-trial-subject",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"general-study",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"patient-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"clinical-trial-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sr-document-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"clinical-trial-series",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"synchronization",
+        "usage":"C",
+        "conditionalStatement":"shall be present if system time is synchronized to an external reference. May be present otherwise.",
+        "informationEntity":"Frame of Reference"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"enhanced-general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sr-document-general",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"SR Document"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sr-document-content",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"SR Document"
+    },
+    {
+        "ciodId":"waveform-annotation-sr",
+        "moduleId":"sop-common",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"SR Document"
+    },
+    {
         "ciodId":"enhanced-mr-image",
         "moduleId":"patient",
         "usage":"M",
@@ -11245,6 +11385,13 @@
         "ciodId":"enhanced-mr-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-mr-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -11446,6 +11593,13 @@
     },
     {
         "ciodId":"mr-spectroscopy",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"MR Spectroscopy"
+    },
+    {
+        "ciodId":"mr-spectroscopy",
         "moduleId":"enhanced-contrast-bolus",
         "usage":"C",
         "conditionalStatement":"Required if contrast media were applied.",
@@ -11630,6 +11784,13 @@
         "ciodId":"enhanced-mr-color-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-mr-color-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -11924,6 +12085,13 @@
         "ciodId":"enhanced-ct-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-ct-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -12617,7 +12785,7 @@
         "ciodId":"ophthalmic-photography-16-bit-image",
         "moduleId":"enhanced-contrast-bolus",
         "usage":"C",
-        "conditionalStatement":"Required if contrast was administered; See Section\u00a0A.42.4.2",
+        "conditionalStatement":"Required if contrast was administered; see Section\u00a0A.42.4.2",
         "informationEntity":"Image"
     },
     {
@@ -13924,6 +14092,13 @@
     },
     {
         "ciodId":"segmentation",
+        "moduleId":"palette-color-lookup-table",
+        "usage":"C",
+        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a value of PALETTE COLOR.",
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"segmentation",
         "moduleId":"specimen",
         "usage":"U",
         "conditionalStatement":null,
@@ -13934,6 +14109,13 @@
         "moduleId":"common-instance-reference",
         "usage":"C",
         "conditionalStatement":"Required if Derivation Image Functional Group (C.7.6.16.2.6) is present.",
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"segmentation",
+        "moduleId":"icc-profile",
+        "usage":"C",
+        "conditionalStatement":"Required if Photometric Interpretation (0028,0004) has a value of PALETTE COLOR.",
         "informationEntity":"Image"
     },
     {
@@ -14829,6 +15011,13 @@
         "ciodId":"enhanced-pet-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"enhanced-pet-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -16871,6 +17060,13 @@
     },
     {
         "ciodId":"legacy-converted-enhanced-ct-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"legacy-converted-enhanced-ct-image",
         "moduleId":"contrast-bolus",
         "usage":"U",
         "conditionalStatement":null,
@@ -17048,6 +17244,13 @@
         "ciodId":"legacy-converted-enhanced-mr-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"legacy-converted-enhanced-mr-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -17237,6 +17440,13 @@
         "ciodId":"legacy-converted-enhanced-pet-image",
         "moduleId":"image-pixel",
         "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"legacy-converted-enhanced-pet-image",
+        "moduleId":"enhanced-patient-orientation",
+        "usage":"U",
         "conditionalStatement":null,
         "informationEntity":"Image"
     },
@@ -22789,6 +22999,153 @@
         "moduleId":"frame-extraction",
         "usage":"C",
         "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"patient",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"clinical-trial-subject",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Patient"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-study",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"patient-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"clinical-trial-study",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Study"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"segmentation-series",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"clinical-trial-series",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Series"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"frame-of-reference",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Frame of Reference"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"enhanced-general-equipment",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Equipment"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-image",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"height-map-segmentation-multi-frame-functional-groups",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"multi-frame-dimension",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"floating-point-image-pixel",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"height-map-segmentation-image",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"icc-profile",
+        "usage":"U",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"sop-common",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"common-instance-reference",
+        "usage":"M",
+        "conditionalStatement":null,
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"frame-extraction",
+        "usage":"C",
+        "conditionalStatement":"Required if the SOP Instance was created in response to a Frame-Level retrieve request",
+        "informationEntity":"Image"
+    },
+    {
+        "ciodId":"height-map-segmentation",
+        "moduleId":"general-reference",
+        "usage":"U",
+        "conditionalStatement":null,
         "informationEntity":"Image"
     },
     {

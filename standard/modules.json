@@ -332,7 +332,7 @@
     {
         "name":"DX Anatomy Imaged",
         "id":"dx-anatomy-imaged",
-        "description":"<p>\n<span href=\"#table_C.8-69\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.2.html#sect_C.8.11.2\" target=\"_blank\">DX Anatomy Imaged Module</a>, which describe the anatomy contained in a DX IOD.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-69\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.2.html#sect_C.8.11.2\" target=\"_blank\">DX Anatomy Imaged Module</a>, which describe the anatomy contained in a <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_A.26.html#sect_A.26\" target=\"_blank\">Digital X-Ray Image IOD</a>.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.2.html#table_C.8-69"
     },
     {
@@ -410,7 +410,7 @@
     {
         "name":"Enhanced Mammography Series",
         "id":"enhanced-mammography-series",
-        "description":"<p>\nThe Breast Tomosynthesis Image IOD uses the <span href=\"#sect_C.7.3.1\">This module </span>, specialized by the Enhanced Mammography Series Module, to describe the DICOM Series Entity described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.3\" target=\"_blank\">Section\u00a0A.1.2.3</a>, and to define what constitutes a Series for the context of a Breast Tomosynthesis device.</p>",
+        "description":"<p>\nThe <span href=\"#sect_A.55\">This module </span> uses the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.3.html#sect_C.7.3.1\" target=\"_blank\">General Series Module</a>, specialized by the Enhanced Mammography Series Module, to describe the DICOM Series Entity described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.3\" target=\"_blank\">Section\u00a0A.1.2.3</a>, and to define what constitutes a Series for the context of a Breast Tomosynthesis device.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.11.10.html#table_C.8-76b"
     },
     {
@@ -442,6 +442,12 @@
         "id":"enhanced-palette-color-lookup-table",
         "description":"<p>\n<span href=\"#table_C.7.6.23-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.23.html#sect_C.7.6.23\" target=\"_blank\">Enhanced Palette Color Lookup Table Module</a>, which define data flow through the Enhanced Blending and Display Pipeline. See <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.23.html#sect_C.7.6.23.1\" target=\"_blank\">Section\u00a0C.7.6.23.1</a> for an overview of the Enhanced Blending and Display Pipeline.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.23.html#table_C.7.6.23-1"
+    },
+    {
+        "name":"Enhanced Patient Orientation",
+        "id":"enhanced-patient-orientation",
+        "description":"<p>\n<span href=\"#table_C.7.6.30-1\">This module </span> specifies the Attributes of the Enhanced Patient Orientation Module, which describe the patient orientation with respect to gravity and equipment</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.30.html#table_C.7.6.30-1"
     },
     {
         "name":"Enhanced PET Acquisition",
@@ -512,7 +518,7 @@
     {
         "name":"Enhanced US Image",
         "id":"enhanced-us-image",
-        "description":"<p>\n<span href=\"#table_C.8.24.3-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.3.html#sect_C.8.24.3\" target=\"_blank\">Enhanced US Image Module</a>. As described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.6\" target=\"_blank\">Section\u00a0A.1.2.6</a>, the Attributes in this Module apply to the first frame of a multi-frame image; any or all of this information may be overridden by Attributes in Per-Frame Functional Groups.</p>",
+        "description":"<p>\n<span href=\"#table_C.8.24.3-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.3.html#sect_C.8.24.3\" target=\"_blank\">Enhanced US Image Module</a>. As described in <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/chapter_A.html#sect_A.1.2.6\" target=\"_blank\">Section\u00a0A.1.2.6</a>, the Attributes in this Module apply to the first frame of a Multi-frame Image; any or all of this information may be overridden by Attributes in Per-Frame Functional Groups.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.24.3.html#table_C.8.24.3-1"
     },
     {
@@ -706,6 +712,18 @@
         "id":"hanging-protocol-environment",
         "description":"<p>\n<span href=\"#table_C.23.2-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.23.2.html#sect_C.23.2\" target=\"_blank\">Hanging Protocol Environment Module</a>, which identify and describe the best suited display environment for a Hanging Protocol.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.23.2.html#table_C.23.2-1"
+    },
+    {
+        "name":"Height Map Segmentation Image",
+        "id":"height-map-segmentation-image",
+        "description":"<p>\n<span href=\"#table_C.8.20-5\">This module </span> defines the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.5.html#sect_C.8.20.5\" target=\"_blank\">Height Map Segmentation Image Module</a>.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.20.5.html#table_C.8.20-5"
+    },
+    {
+        "name":"Multi-frame Functional Groups",
+        "id":"height-map-segmentation-multi-frame-functional-groups",
+        "description":"<p>\n<span href=\"#table_C.7.6.16-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#sect_C.7.6.16\" target=\"_blank\">Multi-frame Functional Groups Module</a>. This Module is included in SOP Instances even if there is only one frame in the Instance.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.16.html#table_C.7.6.16-1"
     },
     {
         "name":"ICC Profile",
@@ -938,7 +956,7 @@
     {
         "name":"Mask",
         "id":"mask",
-        "description":"<p>\n<span href=\"#table_C.7-16\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.10.html#sect_C.7.6.10\" target=\"_blank\">Mask Module</a>, which describe mask operations for a Multi-frame image.</p>",
+        "description":"<p>\n<span href=\"#table_C.7-16\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.10.html#sect_C.7.6.10\" target=\"_blank\">Mask Module</a>, which describe mask operations for a Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.10.html#table_C.7-16"
     },
     {
@@ -1940,13 +1958,13 @@
     {
         "name":"SC Multi-frame Image",
         "id":"sc-multi-frame-image",
-        "description":"<p>\n<span href=\"#table_C.8-25b\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.3.html#sect_C.8.6.3\" target=\"_blank\">SC Multi-frame Image Module</a>, which describe SC Multi-frame images.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-25b\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.3.html#sect_C.8.6.3\" target=\"_blank\">SC Multi-frame Image Module</a>, which describe SC Multi-frame Images.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.3.html#table_C.8-25b"
     },
     {
         "name":"SC Multi-frame Vector",
         "id":"sc-multi-frame-vector",
-        "description":"<p>\n<span href=\"#table_C.8-25c\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.4.html#sect_C.8.6.4\" target=\"_blank\">SC Multi-frame Vector Module</a>, which may be the target of the Frame Increment Pointer (0028,0009) for SC Multi-frame images.</p>",
+        "description":"<p>\n<span href=\"#table_C.8-25c\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.4.html#sect_C.8.6.4\" target=\"_blank\">SC Multi-frame Vector Module</a>, which may be the target of the Frame Increment Pointer (0028,0009) for SC Multi-frame Images.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.6.4.html#table_C.8-25c"
     },
     {
@@ -2060,7 +2078,7 @@
     {
         "name":"SR Document Content",
         "id":"sr-document-content",
-        "description":"<p>\nThis section specifies the Attributes contained in the <span href=\"#sect_C.17.3\">This module </span>. The Attributes in this Module convey the content of an SR Document.</p>",
+        "description":"<p>\n<span href=\"#table_C.17-4\">This module </span> specifies the Attributes contained in the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.17.3.html#sect_C.17.3\" target=\"_blank\">SR Document Content Module</a>. The Attributes in this Module convey the content of an SR Document.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.17.3.html#table_C.17-4"
     },
     {
@@ -2552,7 +2570,7 @@
     {
         "name":"X-Ray Tomography Acquisition",
         "id":"x-ray-tomography-acquisition",
-        "description":"<p>\nThis Module specifies the Attributes of a Tomography acquisition (translation of X-Ray source during the acquisition of a single-frame image).</p>",
+        "description":"<p>\nThis Module specifies the Attributes of a Tomography acquisition (translation of X-Ray source during the acquisition of a Single-frame Image).</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.7.7.html#table_C.8-32"
     },
     {
@@ -2582,7 +2600,7 @@
     {
         "name":"XA/XRF Presentation State Mask",
         "id":"xa-xrf-presentation-state-mask",
-        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.19.html#sect_C.11.19\" target=\"_blank\">XA/XRF Presentation State Mask Module</a>, which describe mask operations for a XA/XRF Multi-frame image.</p>",
+        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.19.html#sect_C.11.19\" target=\"_blank\">XA/XRF Presentation State Mask Module</a>, which describe mask operations for a XA/XRF Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.19.html#table_C.11.19-1"
     },
     {
@@ -2594,7 +2612,7 @@
     {
         "name":"XA/XRF Presentation State Shutter",
         "id":"xa-xrf-presentation-state-shutter",
-        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.20.html#sect_C.11.20\" target=\"_blank\">XA/XRF Presentation State Shutter Module</a>, which describe shutter operations for a XA/XRF Multi-frame image.</p>",
+        "description":"<p>\n<span href=\"#table_C.11.19-1\">This module </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.20.html#sect_C.11.20\" target=\"_blank\">XA/XRF Presentation State Shutter Module</a>, which describe shutter operations for a XA/XRF Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.11.20.html#table_C.11.20-1"
     },
     {

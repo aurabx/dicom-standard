@@ -150,7 +150,7 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.12.html#table_10-15"
     },
     {
-        "name":"Patient Orientation And Equipment Relationship",
+        "name":"Patient Orientation and Equipment Relationship",
         "id":"patient-orientation-and-equipment-relationship",
         "description":"<p>\n<span href=\"#table_10-15\">This macro </span> specifies the Attributes of the Patient Orientation Macro, which describe the Patient Orientation related to gravity and equipment.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.12.html#table_10-15a"
@@ -220,12 +220,6 @@
         "id":"numeric-value",
         "description":"<p>\n<span href=\"#table_10-26\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.22.html#sect_10.22\" target=\"_blank\">Numeric Value Macro</a>, which is used to relate and convey a numeric value to a coded concept.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.22.html#table_10-26"
-    },
-    {
-        "name":"RT Equipment Correlation",
-        "id":"rt-equipment-correlation",
-        "description":"<p>\n<strong>Table\u00a010-27.\u00a0RT Equipment Correlation Macro Attributes</strong>\n</p>",
-        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.23.html#table_10-27"
     },
     {
         "name":"Device Motion Control",
@@ -858,6 +852,12 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.15.3.13.html#table_C.8.15.3.13-1"
     },
     {
+        "name":"RT Cone-Beam Imaging",
+        "id":"rt-cone-beam-imaging",
+        "description":"<p>\n<span href=\"#table_C.8.15.3.14-1\">This macro </span> specifies the Attributes of the RT Cone-Beam Imaging Macro, which is used as a Functional Group Macro.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.15.3.14.html#table_C.8.15.3.14-1"
+    },
+    {
         "name":"Common CT/MR and Photoacoustic Image Description",
         "id":"common-ct-mr-and-photoacoustic-image-description",
         "description":"<p>\n<span href=\"#table_C.8-131\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.16.2.html#sect_C.8.16.2\" target=\"_blank\">Common CT/MR and Photoacoustic Image Description Macro</a>.</p>",
@@ -1298,7 +1298,7 @@
     {
         "name":"Waveform Filter Lookup Table",
         "id":"waveform-filter-lookup-table",
-        "description":"<p>\nThis Macro contains attributes of a Waveform Filter Lookup Table.</p>",
+        "description":"<p>\nThis Macro contains Attributes of a Waveform Filter Lookup Table.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.10.13.html#table_C.10.13-1"
     },
     {
@@ -1406,7 +1406,7 @@
     {
         "name":"Spatial Coordinates",
         "id":"spatial-coordinates",
-        "description":"<p>\n<span href=\"#table_C.18.6-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.6.html#sect_C.18.6\" target=\"_blank\">Spatial Coordinates Macro</a>, which convey Spatial Coordinates in an SCOORD Content Item. An SCOORD Content Item shall always be the Source Content Item of one or more SELECTED FROM Relationships with IMAGE Target Content Items. Each IMAGE Target Content Item shall contain a reference to one single-frame or multi-frame Image.</p>",
+        "description":"<p>\n<span href=\"#table_C.18.6-1\">This macro </span> specifies the Attributes of the <a href=\"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.6.html#sect_C.18.6\" target=\"_blank\">Spatial Coordinates Macro</a>, which convey Spatial Coordinates in an SCOORD Content Item. An SCOORD Content Item shall always be the Source Content Item of one or more SELECTED FROM Relationships with IMAGE Target Content Items. Each IMAGE Target Content Item shall contain a reference to one single-frame or Multi-frame Image.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.18.6.html#table_C.18.6-1"
     },
     {
@@ -1698,6 +1698,12 @@
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.3.3.html#table_C.36.2.3.3-1"
     },
     {
+        "name":"RT Patient Treatment Preparation",
+        "id":"rt-patient-treatment-preparation",
+        "description":"<p>\n<strong>Table\u00a0C.36.2.3.4-1.\u00a0RT Patient Treatment Preparation Macro Attributes</strong>\n</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.3.4.html#table_C.36.2.3.4-1"
+    },
+    {
         "name":"RT Projection Imaging Request Geometry",
         "id":"rt-projection-imaging-request-geometry",
         "description":"<p>\nThe RT Projection Imaging Request Geometry Macro describes the location of the imaging source and image receptor to be used for acquisition.</p>",
@@ -1724,8 +1730,14 @@
     {
         "name":"3D RT Cone-Beam Imaging Geometry",
         "id":"3d-rt-cone-beam-imaging-geometry",
-        "description":"<p>\nThe 3D RT Cone-Beam Imaging Geometry Macro describes the parameters to be applied for a Cone-Beam acquisition in a Radiotherapy context.</p>",
+        "description":"<p>\nThe 3D RT Cone-Beam Imaging Geometry Macros describe the parameters to be applied for a Cone-Beam acquisition in a Radiotherapy context.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.5.html#table_C.36.2.4.5-1"
+    },
+    {
+        "name":"3D RT Cone-Beam Imaging Geometry Optional",
+        "id":"3d-rt-cone-beam-imaging-geometry-optional",
+        "description":"<p>\nThe 3D RT Cone-Beam Imaging Geometry Macros describe the parameters to be applied for a Cone-Beam acquisition in a Radiotherapy context.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.5.html#table_C.36.2.4.5-2"
     },
     {
         "name":"KV Radiation Image Acquisition Parameters",
@@ -1762,6 +1774,12 @@
         "id":"rt-image-frame-context",
         "description":"<p>\nThe RT Image Frame Context Macro contains information about the context of a frame constructed for use in, or acquired during, Radiotherapy treatment sessions.</p>",
         "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.11.html#table_C.36.2.4.11-1"
+    },
+    {
+        "name":"RT Equipment Mapping and Plan Reference",
+        "id":"rt-equipment-mapping-and-plan-reference",
+        "description":"<p>\nThe RT Equipment Mapping and Plan Reference Macro allows to specify the geometric relationship of the imaging acquisition device and/or patient position to an RT Treatment Delivery Device.</p>",
+        "linkToStandard":"http://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.36.2.4.12.html#table_C.36.2.4.12-1"
     },
     {
         "name":"Scope of Inventory",
